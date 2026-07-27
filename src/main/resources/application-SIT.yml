@@ -1,0 +1,13 @@
+server:
+  port: 8082
+  servlet:
+    context-path: /seller-copilot-rest
+
+
+spring:
+  profiles:
+    active: ${env_name:sit}
+  application:
+    name: seller-copilot-rest-svc
+
+HOSTNAME: seller-copilot-rest

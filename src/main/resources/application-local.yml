@@ -1,0 +1,28 @@
+server:
+  port: 8082
+  servlet:
+    context-path: /seller-copilot-rest
+
+
+
+
+rest:
+  client-id: ${TARA_BFF_CLIENT_ID:9999}
+  default-rest-client:
+    max-total: 200
+    default-max-per-route: 30
+    isCertificateVerificationDisabled: false
+  seller-copilot-client:
+    base-url: http://localhost:5000/seller-copilot
+    #base-url: ${SELLER_COPILOT_BASE_URL:https://intdev-api.starhealth.in/seller-copilot}
+    x-api-key: ${SELLER_COPILOT_X_API_KEY:87ygbnu0jn7bI8p1SjER3aZtAV76b46shE6u}
+    max-total: 200
+    default-max-per-route: 30
+  data-connector-client:
+#    base-url: ${DATA_CONNECTOR_BASE_URL:http://localhost:8087/data-connector}
+    base-url: ${DATA_CONNECTOR_BASE_URL:https://intdev-api.starhealth.in/data-connector}
+    x-api-key: ${DATA_CONNECTOR_X_API_KEY:8F5yx4JOWhWqpvWHz0EMfXjqQI4aV3hKPbFx}
+    max-total: 200
+    default-max-per-route: 30
+
+HOSTNAME: seller-copilot-rest
